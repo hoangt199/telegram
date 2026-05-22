@@ -1,0 +1,112 @@
+{
+  "77d4f17b-cf2": {
+    "job_id": "77d4f17b-cf2",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 6 conversations saved",
+    "total": 6,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-05T07:51:53.624840+00:00",
+    "updated_at": "2026-05-05T07:53:58.395539+00:00"
+  },
+  "a5ed2ea4-4da": {
+    "job_id": "a5ed2ea4-4da",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-05T08:08:11.882414+00:00",
+    "updated_at": "2026-05-05T08:11:16.287651+00:00"
+  },
+  "5f631722-be8": {
+    "job_id": "5f631722-be8",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-05T08:18:53.954831+00:00",
+    "updated_at": "2026-05-05T08:21:18.538400+00:00"
+  },
+  "815c19eb-528": {
+    "job_id": "815c19eb-528",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-05T09:31:23.852331+00:00",
+    "updated_at": "2026-05-05T09:33:47.591793+00:00"
+  },
+  "d89fd395-576": {
+    "job_id": "d89fd395-576",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-06T08:13:13.558220+00:00",
+    "updated_at": "2026-05-06T08:15:35.628334+00:00"
+  },
+  "3ad7675e-305": {
+    "job_id": "3ad7675e-305",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-06T08:17:04.239690+00:00",
+    "updated_at": "2026-05-06T08:19:27.304383+00:00"
+  },
+  "9c4b7f2a-e83": {
+    "job_id": "9c4b7f2a-e83",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-06T08:21:47.308227+00:00",
+    "updated_at": "2026-05-06T08:25:30.982150+00:00"
+  },
+  "3c433230-bbe": {
+    "job_id": "3c433230-bbe",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-06T08:27:57.640651+00:00",
+    "updated_at": "2026-05-06T08:31:57.399795+00:00"
+  },
+  "8af839c9-26c": {
+    "job_id": "8af839c9-26c",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-06T08:44:23.093404+00:00",
+    "updated_at": "2026-05-06T08:47:00.504801+00:00"
+  },
+  "a84eb263-6ea": {
+    "job_id": "a84eb263-6ea",
+    "account_id": "user01",
+    "status": "done",
+    "progress": "Done — 0 conversations",
+    "total": 0,
+    "output_file": "/data/user01/conversations.json",
+    "error": null,
+    "created_at": "2026-05-06T09:02:17.589740+00:00",
+    "updated_at": "2026-05-06T09:04:41.233225+00:00"
+  }
+}

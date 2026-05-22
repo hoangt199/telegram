@@ -1,0 +1,60 @@
+Project: Zalo Data Extraction Demo (Forensics-Style)
+1. Mục tiêu
+Xây dựng hệ thống demo thu thập dữ liệu tin nhắn từ Zalo Web bằng phương pháp trích xuất Token (Credential-based Extraction), tương tự cơ chế của các công cụ Digital Forensics như MD-CLOUD.
+
+2. Kiến trúc hệ thống
+Hệ thống được triển khai trên Docker Compose bao gồm:
+
+Service 1: Python Backend (FastAPI) - Đóng vai trò là công cụ trích xuất lõi.
+
+Service 2: n8n - Điều phối luồng dữ liệu (Workflow Automation).
+
+Service 3: PostgreSQL - Lưu trữ dữ liệu tin nhắn đã trích xuất.
+
+Service 4: Nginx - Proxy ngược để quản lý truy cập.
+
+3. Cấu trúc thư mục (Yêu cầu Copilot khởi tạo)
+Plaintext
+/zalo-forensics-demo
+├── docker-compose.yml
+├── /backend
+│   ├── main.py (FastAPI)
+│   ├── core_extractor.py (Logic trích xuất)
+│   └── requirements.txt
+├── /nginx
+│   └── default.conf
+└── .env (Lưu trữ Cookie/Token)
+4. Hướng dẫn chi tiết cho Copilot
+Nhiệm vụ 1: Viết script trích xuất lõi (core_extractor.py)
+"Viết một class Python ZaloExtractor sử dụng thư viện requests. Class này có hàm fetch_conversations() nhận vào zpsid và zpw_vdk từ cookies để gọi API [https://wpa.zalo.me/api/conversation/getlist](https://wpa.zalo.me/api/conversation/getlist). Dữ liệu trả về cần được làm sạch để chỉ giữ lại: tên người gửi, nội dung tin nhắn cuối cùng và timestamp."
+
+Nhiệm vụ 2: Xây dựng API Wrapper (main.py)
+"Sử dụng FastAPI để tạo một endpoint /extract. Khi được gọi, endpoint này sẽ kích hoạt ZaloExtractor. Sử dụng pydantic để định nghĩa schema nhận cookies từ request body. Đảm bảo có xử lý ngoại lệ nếu Token hết hạn hoặc API Zalo trả về lỗi."
+
+Nhiệm vụ 3: Cấu hình hạ tầng (docker-compose.yml)
+"Viết file docker-compose.yml để chạy 3 service:
+
+Backend (build từ folder ./backend).
+
+n8n (image: docker.n8n.io/n8nio/n8n) kết nối với database Postgres.
+
+Postgres để lưu trữ dữ liệu.
+Tất cả chung một network là zalo-demo-net."
+
+Nhiệm vụ 4: Hướng dẫn cấu hình n8n
+"Mô tả các bước tạo một workflow trên n8n:
+
+Node 1: Cron (Chạy mỗi 5 phút).
+
+Node 2: HTTP Request (Gọi đến Backend FastAPI /extract).
+
+Node 3: Item Lists (Tách danh sách tin nhắn).
+
+Node 4: Postgres Node (Insert dữ liệu vào bảng zalo_messages)."
+
+5. Các lưu ý kỹ thuật (Dành cho Copilot)
+Security: Không hardcode token vào code, sử dụng biến môi trường .env.
+
+Headers: Phải giả lập User-Agent giống trình duyệt để tránh bị Zalo chặn.
+
+Format: Dữ liệu thời gian của Zalo thường là Epoch miliseconds, cần convert sang định dạng ISO 8601.

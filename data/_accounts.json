@@ -1,0 +1,24 @@
+{
+  "user01": {
+    "account_id": "user01",
+    "name": "nguyen_van_a",
+    "status": "active",
+    "login_msg": "Login successful.",
+    "created_at": "2026-05-05T07:48:41.873775+00:00",
+    "updated_at": "2026-05-06T10:47:32.842807+00:00",
+    "last_sync": "2026-05-06T09:04:41.235364+00:00",
+    "total_conversations": 0,
+    "qr_generated_at": null
+  },
+  "qr_test": {
+    "account_id": "qr_test",
+    "name": "test_qr",
+    "status": "no_session",
+    "login_msg": "Login failed: QR timeout (5 min)",
+    "created_at": "2026-05-05T08:47:28.800038+00:00",
+    "updated_at": "2026-05-06T02:08:04.226759+00:00",
+    "last_sync": null,
+    "total_conversations": 0,
+    "qr_generated_at": null
+  }
+}

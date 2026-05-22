@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+requests==2.32.3
+pydantic==2.9.2
+playwright==1.44.0
+playwright-stealth==1.0.6
+websocket-client==1.8.0
